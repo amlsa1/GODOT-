@@ -1,0 +1,280 @@
+[gd_scene load_steps=94 format=3 uid="uid://cta0mp254nknc"]
+
+[ext_resource type="Script" path="res://Scene/character_1.gd" id="1_4eklh"]
+[ext_resource type="Texture2D" uid="uid://b5r44n30uysct" path="res://Assest/Default/Nomal/1/_000_250.png" id="1_7d8f1"]
+[ext_resource type="Texture2D" uid="uid://kslp1y4krjr" path="res://Assest/think/_000_125.png" id="2_egjam"]
+[ext_resource type="Texture2D" uid="uid://c3f5d1fcn20j8" path="res://Assest/Default/Nomal/1/_001_125.png" id="2_mn00y"]
+[ext_resource type="Texture2D" uid="uid://dfulxlfy2fova" path="res://Assest/Default/Nomal/1/_002_125.png" id="3_585t1"]
+[ext_resource type="Texture2D" uid="uid://dqew3q56nxxcs" path="res://Assest/Default/Nomal/1/_003_375.png" id="4_ouhmb"]
+[ext_resource type="Texture2D" uid="uid://cit7xxju7fyqo" path="res://Assest/Default/Nomal/1/_004_125.png" id="5_6gycq"]
+[ext_resource type="Texture2D" uid="uid://be80m0i5sivkx" path="res://Assest/Default/Nomal/1/_005_250.png" id="6_mmeiu"]
+[ext_resource type="Texture2D" uid="uid://cwrwpwfbthaga" path="res://Assest/Default/Nomal/1/_006_125.png" id="7_1h7fs"]
+[ext_resource type="Texture2D" uid="uid://cvgocpm2q43vt" path="res://Assest/Default/Nomal/1/_007_125.png" id="8_vljka"]
+[ext_resource type="Texture2D" uid="uid://dcxmg145xcvv4" path="res://Assest/Default/Nomal/2/_000_250.png" id="10_if224"]
+[ext_resource type="Texture2D" uid="uid://bu00coneukgtg" path="res://Assest/Default/Nomal/2/_002_125.png" id="12_624mv"]
+[ext_resource type="Texture2D" uid="uid://bjbfj4gmx3pjs" path="res://Assest/Default/Nomal/2/_003_375.png" id="13_gnjqk"]
+[ext_resource type="Texture2D" uid="uid://bv5sn6qiv2rqi" path="res://Assest/Default/Nomal/2/_004_125.png" id="14_gen63"]
+[ext_resource type="Texture2D" uid="uid://clu4n4178smoe" path="res://Assest/Default/Nomal/2/_005_250.png" id="15_hksvt"]
+[ext_resource type="Texture2D" uid="uid://bceiwjheev3y2" path="res://Assest/Default/Nomal/2/_007_125.png" id="17_4f5u5"]
+[ext_resource type="Texture2D" uid="uid://cpnhdufhs7sfj" path="res://Assest/Default/Nomal/3/_000_250.png" id="18_al2ao"]
+[ext_resource type="Texture2D" uid="uid://cpurrpkwb8lkt" path="res://Assest/Default/Nomal/3/_001_125.png" id="19_k6rfj"]
+[ext_resource type="Texture2D" uid="uid://bnc3jgko6l70m" path="res://Assest/Default/Nomal/3/_002_125.png" id="20_8nlkb"]
+[ext_resource type="Texture2D" uid="uid://dkq1r1s2gu6t4" path="res://Assest/Default/Nomal/3/_003_375.png" id="21_g6r3w"]
+[ext_resource type="Texture2D" uid="uid://l5qqr6qyimgw" path="res://Assest/Default/Nomal/3/_004_125.png" id="22_flhtr"]
+[ext_resource type="Texture2D" uid="uid://djfc3ak83mff4" path="res://Assest/Default/Nomal/3/_005_250.png" id="23_3gtan"]
+[ext_resource type="Texture2D" uid="uid://dd5hhjxxahm4d" path="res://Assest/Default/Nomal/3/_006_125.png" id="24_hx5xs"]
+[ext_resource type="Texture2D" uid="uid://pxrulk0am1sf" path="res://Assest/Default/Nomal/3/_007_125.png" id="25_njjvf"]
+[ext_resource type="Texture2D" uid="uid://b7s8s2e3oo2jt" path="res://Assest/StartUP/Happy/启动动画_000_125.png" id="26_loey6"]
+[ext_resource type="Texture2D" uid="uid://i2i32n8ch51h" path="res://Assest/StartUP/Happy/启动动画_001_125.png" id="27_xf2pr"]
+[ext_resource type="Texture2D" uid="uid://rj0h3cnk7cs0" path="res://Assest/StartUP/Happy/启动动画_002_125.png" id="28_upf8s"]
+[ext_resource type="Texture2D" uid="uid://yyb4o4y06tgh" path="res://Assest/StartUP/Happy/启动动画_003_125.png" id="29_507qe"]
+[ext_resource type="Texture2D" uid="uid://bbatam3o2jnuo" path="res://Assest/StartUP/Happy/启动动画_004_125.png" id="30_7utn4"]
+[ext_resource type="Texture2D" uid="uid://djsodpkytx7ry" path="res://Assest/StartUP/Happy/启动动画_005_125.png" id="31_ntjsg"]
+[ext_resource type="Texture2D" uid="uid://dsf558rg1r0lt" path="res://Assest/StartUP/Happy/启动动画_006_125.png" id="32_fl6l1"]
+[ext_resource type="Texture2D" uid="uid://cllt4gn6plrak" path="res://Assest/StartUP/Happy/启动动画_007_125.png" id="33_uaupr"]
+[ext_resource type="Texture2D" uid="uid://d3fspt7w8mtce" path="res://Assest/StartUP/Happy/启动动画_008_125.png" id="34_xs8dw"]
+[ext_resource type="Texture2D" uid="uid://slk823qn7rp0" path="res://Assest/StartUP/Happy/启动动画_009_125.png" id="35_1jfp1"]
+[ext_resource type="Texture2D" uid="uid://bk0dhpp8287p2" path="res://Assest/StartUP/Happy/启动动画_010_125.png" id="36_7hm4u"]
+[ext_resource type="Texture2D" uid="uid://douhoy1pcgajj" path="res://Assest/StartUP/Happy/启动动画_011_125.png" id="37_o825s"]
+[ext_resource type="Texture2D" uid="uid://bxa82fcoso6nb" path="res://Assest/StartUP/Happy/启动动画_012_125.png" id="38_s1vov"]
+[ext_resource type="Texture2D" uid="uid://bi8mksit7f2wv" path="res://Assest/StartUP/Happy/启动动画_013_125.png" id="39_jyggf"]
+[ext_resource type="Texture2D" uid="uid://chva51sfld0xl" path="res://Assest/StartUP/Happy_1/_008_125.png" id="40_wygu2"]
+[ext_resource type="Texture2D" uid="uid://drfmomnqeevie" path="res://Assest/StartUP/Happy_1/_010_125.png" id="41_ikhm1"]
+[ext_resource type="Texture2D" uid="uid://5soo1rl3hmvh" path="res://Assest/Shutdown/Happy_1/_000_125.png" id="42_2wohd"]
+[ext_resource type="Texture2D" uid="uid://bj2vj16q36jo8" path="res://Assest/Shutdown/Happy_1/_001_125.png" id="43_3nfpv"]
+[ext_resource type="Texture2D" uid="uid://d6phhlxhkfm3" path="res://Assest/Shutdown/Happy_1/_002_125.png" id="44_8h4fq"]
+[ext_resource type="Texture2D" uid="uid://cqwh6rbpyjnld" path="res://Assest/Shutdown/Happy_1/_003_125.png" id="45_cxj8p"]
+[ext_resource type="Texture2D" uid="uid://dbykwglgv1dph" path="res://Assest/Shutdown/Happy_1/_004_125.png" id="46_ea4mg"]
+[ext_resource type="Texture2D" uid="uid://dbi777udx8rjt" path="res://Assest/Shutdown/Happy_1/_005_125.png" id="47_rv3gl"]
+[ext_resource type="Texture2D" uid="uid://dgloways51sdj" path="res://Assest/Shutdown/Happy_1/_006_125.png" id="48_l7hlp"]
+[ext_resource type="Texture2D" uid="uid://cyhangqd473s6" path="res://Assest/Shutdown/Happy_1/_007_125.png" id="49_tifud"]
+[ext_resource type="Texture2D" uid="uid://dwwk1jtdbkv5a" path="res://Assest/Shutdown/Happy_1/_008_125.png" id="50_suchc"]
+[ext_resource type="Texture2D" uid="uid://cac5wv4lkrpnx" path="res://Assest/Shutdown/Happy_1/_009_125.png" id="51_65dry"]
+[ext_resource type="Texture2D" uid="uid://bp4d5x7ppr5eq" path="res://Assest/Shutdown/Happy_1/_010_125.png" id="52_pxfya"]
+[ext_resource type="Texture2D" uid="uid://dks627et3m1cv" path="res://Assest/Shutdown/Happy_1/_011_125.png" id="53_47ees"]
+[ext_resource type="Texture2D" uid="uid://botj1o82mhpy4" path="res://Assest/Shutdown/Happy_1/_012_125.png" id="54_op6fj"]
+[ext_resource type="Texture2D" uid="uid://cr8dgwsvjigwg" path="res://Assest/Shutdown/Happy_1/_013_125.png" id="55_oau5y"]
+[ext_resource type="Texture2D" uid="uid://ca0f657qbwa4w" path="res://Assest/Shutdown/Happy_1/_014_125.png" id="56_k25u5"]
+[ext_resource type="Texture2D" uid="uid://dcqegv8wc08n5" path="res://Assest/Say/Self/A/指着自己说话_000_125.png" id="57_dlwm7"]
+[ext_resource type="Texture2D" uid="uid://1ku5viv4h6ec" path="res://Assest/Say/Self/A/指着自己说话_001_125.png" id="58_jn4j1"]
+[ext_resource type="Texture2D" uid="uid://cwtfvaikyrj0" path="res://Assest/Say/Self/A/指着自己说话_002_125.png" id="59_klh48"]
+[ext_resource type="Texture2D" uid="uid://dict15lxqvdvp" path="res://Assest/Say/Self/A/指着自己说话_003_125.png" id="60_630ql"]
+[ext_resource type="Texture2D" uid="uid://bn3wjw6lh4s4a" path="res://Assest/Say/Shining/B_1/talkwink_000_125.png" id="61_c3x64"]
+[ext_resource type="Texture2D" uid="uid://bjqpxt4kh8xrc" path="res://Assest/Say/Self/A/指着自己说话_004_125.png" id="61_lkxsk"]
+[ext_resource type="Texture2D" uid="uid://diujud5lg4qb3" path="res://Assest/Say/Shining/B_1/talkwink_001_125.png" id="62_qc485"]
+[ext_resource type="Texture2D" uid="uid://c1wyfmqhhn23a" path="res://Assest/Say/Self/A/指着自己说话_005_500.png" id="62_v6igd"]
+[ext_resource type="Texture2D" uid="uid://bb3q1fppke75" path="res://Assest/Say/Shining/B_1/talkwink_002_125.png" id="63_c8jhl"]
+[ext_resource type="Texture2D" uid="uid://ckrttr2fgupmw" path="res://Assest/Say/Shining/B_1/talkwink_003_125.png" id="64_4ahsu"]
+[ext_resource type="Texture2D" uid="uid://dmmtve605s8mw" path="res://Assest/Say/Shining/B_1/talkwink_004_125.png" id="65_cpxcc"]
+[ext_resource type="Texture2D" uid="uid://cg6mt62m43m11" path="res://Assest/Say/Shining/B_1/talkwink_005_250.png" id="66_833f2"]
+[ext_resource type="Texture2D" uid="uid://cu5uuqa2he05p" path="res://Assest/drag/_000_125.png" id="67_vl43f"]
+[ext_resource type="Texture2D" uid="uid://x8emp06asuac" path="res://Assest/drag/_001_125.png" id="68_ocvg5"]
+[ext_resource type="Texture2D" uid="uid://ctlcls18oe8ae" path="res://Assest/drag/_002_125.png" id="69_wo224"]
+[ext_resource type="Texture2D" uid="uid://0sdtr1oos5sb" path="res://Assest/drag/_003_125.png" id="70_xlvw2"]
+[ext_resource type="Texture2D" uid="uid://pxlw3ss4mxo" path="res://Assest/drag/_004_125.png" id="71_k4b16"]
+[ext_resource type="Texture2D" uid="uid://dqtch6vkvy3m1" path="res://Assest/drag/_005_125.png" id="72_ixwv1"]
+[ext_resource type="Texture2D" uid="uid://58cneuhela2t" path="res://Assest/think/_001_125.png" id="74_v32dv"]
+[ext_resource type="Texture2D" uid="uid://dblc12anmtcfj" path="res://Assest/think/_002_125.png" id="75_rva6i"]
+[ext_resource type="Texture2D" uid="uid://p41qb8104qug" path="res://Assest/think/_003_125.png" id="76_5r4b8"]
+[ext_resource type="Texture2D" uid="uid://dlkcu2bxvo46b" path="res://Assest/think/_004_125.png" id="77_8jg40"]
+[ext_resource type="Texture2D" uid="uid://bqvroy1cn2npo" path="res://Assest/think/_005_125.png" id="78_y8q8t"]
+[ext_resource type="Texture2D" uid="uid://3kom240y6nyf" path="res://Assest/think/_006_125.png" id="79_62ji7"]
+[ext_resource type="Texture2D" uid="uid://b0u5ujwpiflry" path="res://Assest/think/_007_125.png" id="80_wcps3"]
+[ext_resource type="Texture2D" uid="uid://bpwskov7ji7qe" path="res://Assest/think/_008_125.png" id="81_1mxga"]
+
+[sub_resource type="Animation" id="Animation_fik5p"]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_egjam")]
+}
+
+[sub_resource type="Animation" id="Animation_ol6jk"]
+resource_name = "START"
+length = 1.875
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1, 1.13333, 1.23333, 1.36667, 1.5, 1.63333, 1.75, 1.875),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("26_loey6"), ExtResource("27_xf2pr"), ExtResource("28_upf8s"), ExtResource("29_507qe"), ExtResource("30_7utn4"), ExtResource("31_ntjsg"), ExtResource("32_fl6l1"), ExtResource("33_uaupr"), ExtResource("34_xs8dw"), ExtResource("35_1jfp1"), ExtResource("36_7hm4u"), ExtResource("37_o825s"), ExtResource("38_s1vov"), ExtResource("39_jyggf"), ExtResource("40_wygu2"), ExtResource("41_ikhm1")]
+}
+
+[sub_resource type="Animation" id="Animation_g80je"]
+resource_name = "speaking"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_7d8f1"), ExtResource("2_mn00y"), ExtResource("3_585t1"), ExtResource("4_ouhmb"), ExtResource("5_6gycq"), ExtResource("6_mmeiu"), ExtResource("7_1h7fs"), ExtResource("8_vljka"), ExtResource("1_7d8f1")]
+}
+
+[sub_resource type="Animation" id="Animation_dwb4b"]
+resource_name = "default_2"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("10_if224"), ExtResource("13_gnjqk"), ExtResource("12_624mv"), ExtResource("13_gnjqk"), ExtResource("14_gen63"), ExtResource("15_hksvt"), ExtResource("12_624mv"), ExtResource("17_4f5u5"), ExtResource("10_if224")]
+}
+
+[sub_resource type="Animation" id="Animation_jf0jo"]
+resource_name = "default_3"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("18_al2ao"), ExtResource("19_k6rfj"), ExtResource("20_8nlkb"), ExtResource("21_g6r3w"), ExtResource("22_flhtr"), ExtResource("23_3gtan"), ExtResource("24_hx5xs"), ExtResource("25_njjvf"), ExtResource("18_al2ao")]
+}
+
+[sub_resource type="Animation" id="Animation_p04km"]
+resource_name = "drag"
+length = 0.65
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("67_vl43f"), ExtResource("68_ocvg5"), ExtResource("69_wo224"), ExtResource("70_xlvw2"), ExtResource("71_k4b16"), ExtResource("72_ixwv1")]
+}
+
+[sub_resource type="Animation" id="Animation_i3nf4"]
+resource_name = "quitgame"
+length = 1.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1, 1.13333, 1.23333, 1.36667, 1.5, 1.63333, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("42_2wohd"), ExtResource("43_3nfpv"), ExtResource("44_8h4fq"), ExtResource("45_cxj8p"), ExtResource("46_ea4mg"), ExtResource("47_rv3gl"), ExtResource("48_l7hlp"), ExtResource("49_tifud"), ExtResource("50_suchc"), ExtResource("51_65dry"), ExtResource("52_pxfya"), ExtResource("53_47ees"), ExtResource("54_op6fj"), ExtResource("55_oau5y"), ExtResource("56_k25u5")]
+}
+
+[sub_resource type="Animation" id="Animation_4cmpj"]
+resource_name = "speaking_1"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.233333, 0.366667, 0.5, 0.633333, 0.766667, 0.933333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("57_dlwm7"), ExtResource("58_jn4j1"), ExtResource("59_klh48"), ExtResource("60_630ql"), ExtResource("61_lkxsk"), ExtResource("62_v6igd"), ExtResource("61_lkxsk"), ExtResource("61_lkxsk")]
+}
+
+[sub_resource type="Animation" id="Animation_loyem"]
+resource_name = "speaking_2"
+length = 0.65
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("61_c3x64"), ExtResource("62_qc485"), ExtResource("63_c8jhl"), ExtResource("64_4ahsu"), ExtResource("65_cpxcc"), ExtResource("66_833f2")]
+}
+
+[sub_resource type="Animation" id="Animation_tds45"]
+resource_name = "thinking"
+
+[sub_resource type="Animation" id="Animation_40pr4"]
+resource_name = "thinking_1"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Portrait:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.233333, 0.366667, 0.5, 0.633333, 0.733333, 0.866667, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_egjam"), ExtResource("74_v32dv"), ExtResource("75_rva6i"), ExtResource("76_5r4b8"), ExtResource("77_8jg40"), ExtResource("78_y8q8t"), ExtResource("79_62ji7"), ExtResource("80_wcps3"), ExtResource("81_1mxga")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jf4am"]
+_data = {
+"RESET": SubResource("Animation_fik5p"),
+"START": SubResource("Animation_ol6jk"),
+"default": SubResource("Animation_g80je"),
+"default_2": SubResource("Animation_dwb4b"),
+"default_3": SubResource("Animation_jf0jo"),
+"drag_1": SubResource("Animation_p04km"),
+"quitgame": SubResource("Animation_i3nf4"),
+"speaking_1": SubResource("Animation_4cmpj"),
+"speaking_2": SubResource("Animation_loyem"),
+"thinking": SubResource("Animation_tds45"),
+"thinking_1": SubResource("Animation_40pr4")
+}
+
+[node name="Character" type="Node2D"]
+script = ExtResource("1_4eklh")
+
+[node name="Portrait" type="Sprite2D" parent="."]
+position = Vector2(214, 500)
+texture = ExtResource("2_egjam")
+
+[node name="Area2D" type="Area2D" parent="Portrait"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Portrait/Area2D"]
+polygon = PackedVector2Array(-215, -501, -215, 526, 267, 526, 259, -505)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_jf4am")
+}
+
+[connection signal="input_event" from="Portrait/Area2D" to="." method="_on_area_2d_input_event"]
